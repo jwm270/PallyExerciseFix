@@ -1,0 +1,15 @@
+C:\Users\jwm27\OneDrive\Desktop\repos\PalindromeExercise\PalindromeExercise\PalindromeExercise\PalindromeExercise\bin\Debug\net9.0\PalindromeExercise.exe
+C:\Users\jwm27\OneDrive\Desktop\repos\PalindromeExercise\PalindromeExercise\PalindromeExercise\PalindromeExercise\bin\Debug\net9.0\PalindromeExercise.deps.json
+C:\Users\jwm27\OneDrive\Desktop\repos\PalindromeExercise\PalindromeExercise\PalindromeExercise\PalindromeExercise\bin\Debug\net9.0\PalindromeExercise.runtimeconfig.json
+C:\Users\jwm27\OneDrive\Desktop\repos\PalindromeExercise\PalindromeExercise\PalindromeExercise\PalindromeExercise\bin\Debug\net9.0\PalindromeExercise.dll
+C:\Users\jwm27\OneDrive\Desktop\repos\PalindromeExercise\PalindromeExercise\PalindromeExercise\PalindromeExercise\bin\Debug\net9.0\PalindromeExercise.pdb
+C:\Users\jwm27\OneDrive\Desktop\repos\PalindromeExercise\PalindromeExercise\PalindromeExercise\PalindromeExercise\obj\Debug\net9.0\PalindromeExercise.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jwm27\OneDrive\Desktop\repos\PalindromeExercise\PalindromeExercise\PalindromeExercise\PalindromeExercise\obj\Debug\net9.0\PalindromeExercise.AssemblyInfoInputs.cache
+C:\Users\jwm27\OneDrive\Desktop\repos\PalindromeExercise\PalindromeExercise\PalindromeExercise\PalindromeExercise\obj\Debug\net9.0\PalindromeExercise.AssemblyInfo.cs
+C:\Users\jwm27\OneDrive\Desktop\repos\PalindromeExercise\PalindromeExercise\PalindromeExercise\PalindromeExercise\obj\Debug\net9.0\PalindromeExercise.csproj.CoreCompileInputs.cache
+C:\Users\jwm27\OneDrive\Desktop\repos\PalindromeExercise\PalindromeExercise\PalindromeExercise\PalindromeExercise\obj\Debug\net9.0\PalindromeExercise.sourcelink.json
+C:\Users\jwm27\OneDrive\Desktop\repos\PalindromeExercise\PalindromeExercise\PalindromeExercise\PalindromeExercise\obj\Debug\net9.0\PalindromeExercise.dll
+C:\Users\jwm27\OneDrive\Desktop\repos\PalindromeExercise\PalindromeExercise\PalindromeExercise\PalindromeExercise\obj\Debug\net9.0\refint\PalindromeExercise.dll
+C:\Users\jwm27\OneDrive\Desktop\repos\PalindromeExercise\PalindromeExercise\PalindromeExercise\PalindromeExercise\obj\Debug\net9.0\PalindromeExercise.pdb
+C:\Users\jwm27\OneDrive\Desktop\repos\PalindromeExercise\PalindromeExercise\PalindromeExercise\PalindromeExercise\obj\Debug\net9.0\PalindromeExercise.genruntimeconfig.cache
+C:\Users\jwm27\OneDrive\Desktop\repos\PalindromeExercise\PalindromeExercise\PalindromeExercise\PalindromeExercise\obj\Debug\net9.0\ref\PalindromeExercise.dll
